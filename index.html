@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shah Computer & Mobile Shop</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f5f7fb;color:#172033}
+header{background:#0b4f6c;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:bold}.nav a{color:white;text-decoration:none;margin:0 8px}
+.hero{padding:55px 6%;background:linear-gradient(135deg,#0b4f6c,#087e8b);color:white;text-align:center}
+.hero h1{font-size:42px;margin:0 0 12px}.hero p{font-size:19px}
+.btn{display:inline-block;background:#ffb703;color:#172033;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold;margin:8px}
+section{padding:40px 6%}h2{text-align:center;color:#0b4f6c;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;border-radius:14px;padding:18px;text-align:center;box-shadow:0 3px 12px #0001}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:10px;background:#e8eef2}
+.card h3{margin:12px 0 6px}.card p{margin:5px 0;color:#596579}
+.service{font-size:18px;padding:22px}.service span{font-size:30px}
+.contact{background:#eaf6f8;text-align:center}
+footer{background:#102a43;color:white;text-align:center;padding:20px}
+.lang{background:white;color:#0b4f6c;border:0;border-radius:6px;padding:7px 10px;font-weight:bold}
+@media(max-width:600px){.hero h1{font-size:30px}.nav{width:100%;text-align:center}.nav a{display:inline-block;margin:5px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Shah Computer & Mobile Shop</div>
+<div class="nav"><a href="#mobiles">Mobiles</a><a href="#laptops">Laptops</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+<button class="lang" onclick="toggleLang()">اردو / English</button>
+</header>
+
+<div class="hero">
+<h1 id="title">Shah Computer & Mobile Shop</h1>
+<p id="subtitle">Mobiles • Laptops • Computers • Online & Digital Services</p>
+<a class="btn" href="https://wa.me/923339674238">WhatsApp Us</a>
+<a class="btn" href="#contact">Contact Shop</a>
+</div>
+
+<section id="mobiles">
+<h2 id="mobileTitle">Mobile Phones</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=80"><h3>Smartphones</h3><p>New & quality mobile phones</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=700&q=80"><h3>Android Phones</h3><p>Popular brands & models</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=700&q=80"><h3>Mobile Accessories</h3><p>Chargers, covers & more</p></div>
+</div>
+</section>
+
+<section id="laptops">
+<h2>Laptops & Computers</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=700&q=80"><h3>Laptops</h3><p>New & used laptops</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=700&q=80"><h3>Desktop Computers</h3><p>Computers & parts</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&w=700&q=80"><h3>Printers & Scanners</h3><p>Office equipment & support</p></div>
+</div>
+</section>
+
+<section id="services">
+<h2>Online & Digital Services</h2>
+<div class="grid">
+<div class="card service"><span>💳</span><h3>EasyPaisa / JazzCash</h3><p>Digital payment & money transfer services</p></div>
+<div class="card service"><span>🖨️</span><h3>Printing & Scanning</h3><p>Print, scan, photocopy and documents</p></div>
+<div class="card service"><span>🪪</span><h3>Online Applications</h3><p>Help with available online forms and services</p></div>
+<div class="card service"><span>💻</span><h3>Computer Services</h3><p>Software, Windows and basic computer support</p></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Visit / Contact Us</h2>
+<p><b>📍 Address:</b> Main Bazar, Hangu, KPK, Pakistan</p>
+<p><b>📞 Phone:</b> 0333-9674238</p>
+<a class="btn" href="tel:+923339674238">Call Now</a>
+<a class="btn" href="https://wa.me/923339674238">WhatsApp</a>
+</section>
+
+<footer>© 2026 Shah Computer & Mobile Shop — Hangu, KPK</footer>
+
+<script>
+let urdu=false;
+function toggleLang(){
+ urdu=!urdu;
+ document.getElementById("title").textContent=urdu?"شاہ کمپیوٹر اینڈ موبائل شاپ":"Shah Computer & Mobile Shop";
+ document.getElementById("subtitle").textContent=urdu?"موبائل • لیپ ٹاپ • کمپیوٹر • آن لائن سروسز":"Mobiles • Laptops • Computers • Online & Digital Services";
+ document.getElementById("mobileTitle").textContent=urdu?"موبائل فونز":"Mobile Phones";
+}
+</script>
+</body>
+</html>
